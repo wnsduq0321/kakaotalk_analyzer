@@ -24,18 +24,12 @@
     <ClCompile Include="parser.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
-    <ClCompile Include="stats.c">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="message.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
     <ClInclude Include="parser.h">
-      <Filter>헤더 파일</Filter>
-    </ClInclude>
-    <ClInclude Include="stats.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
   </ItemGroup>
