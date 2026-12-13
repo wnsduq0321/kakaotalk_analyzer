@@ -16,7 +16,14 @@ int main(void) {
 		printf("2. 기본 정보 (총 메시지 수, 참여자 수)\n");
 		printf("0. 종료\n");
 		printf("선택 > ");
-		scanf("%d", &N);
+		int ok = scanf("%d", &N);
+		int ch;
+		while ((ch = getchar()) != '\n' && ch != EOF);	// 입력 버퍼에 남은 글자 버리기
+		if (ok != 1) {
+			if (ch == EOF) break;
+			printf("숫자를 입력하세요.\n");
+			continue;
+		}
 		if (N == 0) {
 			printf("종료");
 			break;
@@ -29,6 +36,6 @@ int main(void) {
 		}
 	}
 
-
+	free_messages();	// 프로그램 끝나기 전에 동적할당한 메모리 전부 해제
 	return 0;
 }
