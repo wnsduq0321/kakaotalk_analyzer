@@ -1,2 +1,2 @@
 #pragma once
-void read_txt(void);
+void read_txt(const char* filename);
